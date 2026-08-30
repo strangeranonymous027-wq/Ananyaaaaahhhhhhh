@@ -1,0 +1,1 @@
+Open index.html on a phone/browser. PIN: 2234. Hint: Last 4 digit of ur Instagram account.
